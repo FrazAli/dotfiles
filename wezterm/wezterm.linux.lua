@@ -10,7 +10,11 @@ return {
   -- The remote desktop provides an X11 display.
   enable_wayland = false,
   -- Bundled with WezTerm; no system font installation required.
-  font = wezterm.font("JetBrains Mono"),
+  -- font = wezterm.font("JetBrains Mono"),
+  font = wezterm.font_with_fallback({
+    "JetBrainsMono Nerd Font Mono",
+    "Noto Sans Symbols",
+  }),
   font_size = 15.0,
   -- Avoid depending on GPU acceleration in the remote desktop session.
   front_end = "Software",
