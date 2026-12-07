@@ -2,7 +2,7 @@ return {
 	{
 		"neovim-treesitter/nvim-treesitter",
 		lazy = false,
-		build = ":TSUpdate",
+		-- build = ":TSUpdate",
 		dependencies = {
 			"neovim-treesitter/treesitter-parser-registry",
 			"windwp/nvim-ts-autotag",
@@ -54,7 +54,7 @@ return {
 			})
 
 			-- Kick off async parser install; no-op if already installed.
-			pcall(require("nvim-treesitter").install, languages)
+			-- pcall(require("nvim-treesitter").install, languages)
 		end,
 	},
 }
